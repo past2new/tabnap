@@ -1,11 +1,21 @@
 # TabNap
 
-Modern Chrome/Edge Resource Manager
+TabNap helps you reduce browser memory usage by intelligently pausing inactive tabs.
 
-Manage inactive tabs intelligently.
+Features
 
-Monitor RAM usage.
+• Pause inactive tabs
+• Reduce RAM usage
+• Monitor browser resource usage
+• Monthly resource savings
+• Lightweight
+• Works inside Microsoft Edge
 
-Track browser resources.
+Privacy
 
-Stay fast without losing your workflow.
+TabNap does not collect, store, or transmit any personal information.
+
+Support
+
+Email:
+past2newdev@gmail.com
