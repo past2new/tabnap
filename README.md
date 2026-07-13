@@ -1,6 +1,6 @@
 # TabNap
 
-Modern Chrome Resource Manager
+Modern Chrome/Edge Resource Manager
 
 Manage inactive tabs intelligently.
 
